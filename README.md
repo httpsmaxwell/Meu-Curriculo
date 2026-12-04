@@ -8,7 +8,7 @@ Currículo online de Maxwell Oliveira, Desenvolvedor · QA · Automação, de Ma
 
 - **Sobre:** resumo profissional
 - **Experiência profissional:** estágios em QA e desenvolvimento de software e experiência administrativa
-- **Formação:** graduação em Ciência da Computação e ensino médio
+- **Formação:** Inteligência Artificial e Ciência de Dados (Anhanguera), trilha de Análise de Dados (INDT) e ensino médio
 - **Habilidades:** linguagens, frameworks e ferramentas
 - **Certificados:** cursos de Python, Deep Learning, Cyber Security, IoT e outros
 - **Interesses**
