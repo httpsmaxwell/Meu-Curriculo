@@ -12,7 +12,7 @@ Currículo online de Maxwell Oliveira, Desenvolvedor · QA · Automação, de Ma
 - **Habilidades:** linguagens, frameworks e ferramentas
 - **Certificados:** cursos de Python, Deep Learning, Cyber Security, IoT e outros
 - **Interesses**
-- **Projetos:** seis projetos próprios, com links para sites publicados ou repositórios
+- **Projetos:** projetos próprios, com links para sites publicados ou repositórios
 
 ## Recursos da página
 
