@@ -159,7 +159,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 0 40px}
   .side{position:static;text-align:left;border:0;box-shadow:none;padding:0 0 12px;margin-bottom:8px}
   .side::before,.avatar{display:none}
   .social{justify-content:flex-start}
-  section.card{border:0;border-top:1px solid #bbb;border-radius:0;padding:14px 0;margin:0;box-shadow:none;opacity:1;transform:none;break-inside:auto}
+  section.card,html.js section.card{border:0;border-top:1px solid #bbb;border-radius:0;padding:14px 0;margin:0;box-shadow:none;opacity:1;transform:none;transition:none;break-inside:auto}
   .item{break-inside:avoid}
   .project-grid{grid-template-columns:1fr}
   .project{break-inside:avoid}
@@ -169,7 +169,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 0 40px}
 }
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
-  section.card{opacity:1;transform:none}
+  section.card,html.js section.card{opacity:1;transform:none}
 }
 </style>
 </head>
